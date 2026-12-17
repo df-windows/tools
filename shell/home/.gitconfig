@@ -57,3 +57,7 @@
 	# https://git-scm.com/docs/git-config#Documentation/git-config.txt-username
 	# https://archive.is/ODfGl#Documentation/git-config.txt-username
 	name = Dmitrii Fediuk
+# 2026-12-17
+# https://github.com/df-upwork/nationalglasspartitions.co.uk/blob/2026-12-17--1/ꙮ/≺/81–100/96.md#32-composerjson-и-локальная-среда-windows
+[url "https://github.com/national-glass-partitions/core.git"]
+	insteadOf = git@github.com:national-glass-partitions/core.git
